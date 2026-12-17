@@ -3,7 +3,7 @@
 **Own, audit, and migrate your entire Slack history — 100% locally.**  
 Archive public & private channels, 1:1 & group DMs, thread replies, external user profiles, and private attachments into an open **SQLite + raw JSON** archive with a built-in native offline reader.
 
-[![Platforms](https://img.shields.io/badge/Platforms-macOS%20%7C%20Windows%20%7C%20Linux-5b3ba6?style=flat-square)](https://www.slackei.com)
+[![Platforms](https://img.shields.io/badge/Platforms-macOS%20%7C%20Windows-5b3ba6?style=flat-square)](https://www.slackei.com)
 [![Local-First](https://img.shields.io/badge/Privacy-100%25%20Local--First-059669?style=flat-square)](#local-first-security)
 [![Storage](https://img.shields.io/badge/Storage-SQLite%20%2B%20Raw%20JSON-0284c7?style=flat-square)](#open-dual-storage-architecture)
 [![Website](https://img.shields.io/badge/Website-Visit%20Product%20Site-18181b?style=flat-square)](https://www.slackei.com)
